@@ -1,0 +1,12 @@
+{
+  "name": "ventopanel-demo-nodejs",
+  "version": "1.0.0",
+  "description": "VentoPanel demo Node.js app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
